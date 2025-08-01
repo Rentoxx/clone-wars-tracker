@@ -1,0 +1,1253 @@
+[
+  {
+    "arcTitle": "Die Vorgeschichte",
+    "episodes": [
+      {
+        "chronoId": 1,
+        "season": 2,
+        "episode": 16,
+        "title": "Katz und Maus",
+        "videoId": "3fc6e981-8dff-462c-b1fa-1183403dc39d",
+        "watched": false
+      },
+      {
+        "chronoId": 2,
+        "season": 1,
+        "episode": 16,
+        "title": "Der verborgene Feind",
+        "videoId": "06e3d23a-d533-4034-a010-388373708e0e",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "The Clone Wars Kinofilm",
+    "isMovie": true,
+    "episodes": [
+      {
+        "chronoId": "T",
+        "season": 0,
+        "episode": 0,
+        "title": "The Clone Wars (Film)",
+        "videoId": "377f52c1-9759-436c-948a-1b1e0d3f22c6",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 1 & 3 Mix",
+    "episodes": [
+      {
+        "chronoId": 3,
+        "season": 3,
+        "episode": 1,
+        "title": "Klonkadetten",
+        "videoId": "626f2814-a82f-41e2-b159-56687c2b3e8c",
+        "watched": false
+      },
+      {
+        "chronoId": 4,
+        "season": 3,
+        "episode": 3,
+        "title": "Versorgungslinien",
+        "videoId": "632b84a9-17d4-42b8-93e1-72990422d8f9",
+        "watched": false
+      },
+      {
+        "chronoId": 5,
+        "season": 1,
+        "episode": 1,
+        "title": "Hinterhalt",
+        "videoId": "6dc09139-4903-4519-87a3-e69e4776f27b",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Die Malevolence",
+    "episodes": [
+      {
+        "chronoId": 6,
+        "season": 1,
+        "episode": 2,
+        "title": "Aufstieg der Malevolence",
+        "videoId": "28169e0e-f886-452f-9173-77a8353d9e9e",
+        "watched": false
+      },
+      {
+        "chronoId": 7,
+        "season": 1,
+        "episode": 3,
+        "title": "Schatten der Malevolence",
+        "videoId": "d98ca66a-a5c9-436a-9f5b-419b359f1f0f",
+        "watched": false
+      },
+      {
+        "chronoId": 8,
+        "season": 1,
+        "episode": 4,
+        "title": "Zerstöre die Malevolence",
+        "videoId": "12738982-f537-4598-9418-0ea14d02e0d3",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Domino Squad & R2",
+    "episodes": [
+      {
+        "chronoId": 9,
+        "season": 1,
+        "episode": 5,
+        "title": "Rekruten",
+        "videoId": "586e9259-7080-4786-8809-9045763351bb",
+        "watched": false
+      },
+      {
+        "chronoId": 10,
+        "season": 1,
+        "episode": 6,
+        "title": "Der Untergang eines Droiden",
+        "videoId": "8431c810-336c-4573-b353-2e21262d0577",
+        "watched": false
+      },
+      {
+        "chronoId": 11,
+        "season": 1,
+        "episode": 7,
+        "title": "Duell der Droiden",
+        "videoId": "29fca851-a795-4639-8179-88390b34764d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 1 Fortsetzung",
+    "episodes": [
+      {
+        "chronoId": 12,
+        "season": 1,
+        "episode": 8,
+        "title": "Bombad-Jedi",
+        "videoId": "826c7155-75e9-4562-a313-9118a1a3832c",
+        "watched": false
+      },
+      {
+        "chronoId": 13,
+        "season": 1,
+        "episode": 9,
+        "title": "Mantel der Dunkelheit",
+        "videoId": "b88b0151-9366-43f0-8c9e-5884964b732e",
+        "watched": false
+      },
+      {
+        "chronoId": 14,
+        "season": 1,
+        "episode": 10,
+        "title": "Grievous' Versteck",
+        "videoId": "18c21869-3221-4d43-912b-0925e0a493a7",
+        "watched": false
+      },
+      {
+        "chronoId": 15,
+        "season": 1,
+        "episode": 11,
+        "title": "Dooku gefangen",
+        "videoId": "81f2de2e-36e2-4613-992a-8451125219e4",
+        "watched": false
+      },
+      {
+        "chronoId": 16,
+        "season": 1,
+        "episode": 12,
+        "title": "Der Gungan-General",
+        "videoId": "d33a18a2-2384-486a-b45a-3375c87e9c52",
+        "watched": false
+      },
+      {
+        "chronoId": 17,
+        "season": 1,
+        "episode": 13,
+        "title": "Jedi-Absturz",
+        "videoId": "921221c3-372e-48a6-a42d-128265a6f23b",
+        "watched": false
+      },
+      {
+        "chronoId": 18,
+        "season": 1,
+        "episode": 14,
+        "title": "Verteidiger des Friedens",
+        "videoId": "6f7096e8-2321-4f1b-9e4a-9b4562817865",
+        "watched": false
+      },
+      {
+        "chronoId": 19,
+        "season": 1,
+        "episode": 15,
+        "title": "Übergriff",
+        "videoId": "09156094-a65c-4340-a078-1d0799f9c73a",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Blau-Schatten-Virus",
+    "episodes": [
+      {
+        "chronoId": 20,
+        "season": 1,
+        "episode": 17,
+        "title": "Blau-Schatten-Virus",
+        "videoId": "93a6cf3a-1345-4228-a326-e170c0c68f15",
+        "watched": false
+      },
+      {
+        "chronoId": 21,
+        "season": 1,
+        "episode": 18,
+        "title": "Geheimnis der tausend Monde",
+        "videoId": "f626d7d8-1e4e-436f-8d48-6180155b1f5d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Befreiung von Ryloth",
+    "episodes": [
+      {
+        "chronoId": 22,
+        "season": 1,
+        "episode": 19,
+        "title": "Sturm über Ryloth",
+        "videoId": "8482705e-137b-474c-a111-a83a45c3b9c7",
+        "watched": false
+      },
+      {
+        "chronoId": 23,
+        "season": 1,
+        "episode": 20,
+        "title": "Unschuldige von Ryloth",
+        "videoId": "63f705e4-8d47-4e38-993d-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 24,
+        "season": 1,
+        "episode": 21,
+        "title": "Freiheit auf Ryloth",
+        "videoId": "025816e8-25f0-453c-b16a-0d9c4c70d057",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Holocron-Raub",
+    "episodes": [
+      {
+        "chronoId": 25,
+        "season": 2,
+        "episode": 1,
+        "title": "Holocron-Raub",
+        "videoId": "129ffe68-9889-4919-9189-2af4e259e8f6",
+        "watched": false
+      },
+      {
+        "chronoId": 26,
+        "season": 2,
+        "episode": 2,
+        "title": "Tödliche Fracht",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 27,
+        "season": 2,
+        "episode": 3,
+        "title": "Kinder der Macht",
+        "videoId": "662054a8-6486-4527-902e-ddb8964c0525",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Die Zillo-Bestie",
+    "episodes": [
+      {
+        "chronoId": 28,
+        "season": 2,
+        "episode": 17,
+        "title": "Kopfgeldjäger",
+        "videoId": "6732f746-17b5-406b-944a-10cb46205494",
+        "watched": false
+      },
+      {
+        "chronoId": 29,
+        "season": 2,
+        "episode": 18,
+        "title": "Die Zillo-Bestie",
+        "videoId": "808c4535-9196-4155-8321-4e7886470876",
+        "watched": false
+      },
+      {
+        "chronoId": 30,
+        "season": 2,
+        "episode": 19,
+        "title": "Die Zillo-Bestie schlägt zurück",
+        "videoId": "61a20159-e94f-4422-a9d5-1f953a9924c5",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Zweite Schlacht von Geonosis",
+    "episodes": [
+      {
+        "chronoId": 31,
+        "season": 2,
+        "episode": 4,
+        "title": "Senatsspion",
+        "videoId": "19f96b99-1300-413c-824c-d477e69f0692",
+        "watched": false
+      },
+      {
+        "chronoId": 32,
+        "season": 2,
+        "episode": 5,
+        "title": "Landung bei Point Rain",
+        "videoId": "025a1e26-e155-4426-8add-452174f67c52",
+        "watched": false
+      },
+      {
+        "chronoId": 33,
+        "season": 2,
+        "episode": 6,
+        "title": "Waffenfabrik",
+        "videoId": "3c72e293-973a-45c1-9257-2e118c72b220",
+        "watched": false
+      },
+      {
+        "chronoId": 34,
+        "season": 2,
+        "episode": 7,
+        "title": "Vermächtnis des Terrors",
+        "videoId": "f623e161-129b-4e1b-a61f-13a695f85060",
+        "watched": false
+      },
+      {
+        "chronoId": 35,
+        "season": 2,
+        "episode": 8,
+        "title": "Gehirninvasoren",
+        "videoId": "1d8e1351-3444-489e-939e-22442240562e",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 2 Fortsetzung",
+    "episodes": [
+      {
+        "chronoId": 36,
+        "season": 2,
+        "episode": 9,
+        "title": "Grievous' Intrige",
+        "videoId": "28169e0e-f886-452f-9173-77a8353d9e9e",
+        "watched": false
+      },
+      {
+        "chronoId": 37,
+        "season": 2,
+        "episode": 10,
+        "title": "Der Deserteur",
+        "videoId": "93690a2d-2292-4911-9a25-9508544e3b3e",
+        "watched": false
+      },
+      {
+        "chronoId": 38,
+        "season": 2,
+        "episode": 11,
+        "title": "Lichtschwert verloren",
+        "videoId": "214a1d47-832f-410c-8035-23c01e389445",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Mandalore",
+    "episodes": [
+      {
+        "chronoId": 39,
+        "season": 2,
+        "episode": 12,
+        "title": "Die Verschwörung von Mandalore",
+        "videoId": "c76a1435-209a-413c-994c-87d39a667362",
+        "watched": false
+      },
+      {
+        "chronoId": 40,
+        "season": 2,
+        "episode": 13,
+        "title": "Reise der Versuchung",
+        "videoId": "4c43a432-843e-4573-827c-3f2d228c2e42",
+        "watched": false
+      },
+      {
+        "chronoId": 41,
+        "season": 2,
+        "episode": 14,
+        "title": "Herzogin von Mandalore",
+        "videoId": "765d7065-224e-473d-8e42-1e2446d4204d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Boba Fetts Rache",
+    "episodes": [
+      {
+        "chronoId": 42,
+        "season": 2,
+        "episode": 20,
+        "title": "Todesfalle",
+        "videoId": "54e1837c-3571-4217-a481-42213715c0d2",
+        "watched": false
+      },
+      {
+        "chronoId": 43,
+        "season": 2,
+        "episode": 21,
+        "title": "R2 kehrt heim",
+        "videoId": "2013e843-8f23-441d-a232-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 44,
+        "season": 2,
+        "episode": 22,
+        "title": "Tödliche Jagd",
+        "videoId": "41566711-6433-40a2-b924-42b8e360f065",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 3 Start",
+    "episodes": [
+      {
+        "chronoId": 45,
+        "season": 3,
+        "episode": 5,
+        "title": "Korruption",
+        "videoId": "41e92437-1830-4e30-b385-d3c5003e670d",
+        "watched": false
+      },
+      {
+        "chronoId": 46,
+        "season": 3,
+        "episode": 6,
+        "title": "Die Akademie",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 47,
+        "season": 3,
+        "episode": 7,
+        "title": "Attentäter",
+        "videoId": "56960155-4d2d-4d37-8f5c-8979148b111e",
+        "watched": false
+      },
+      {
+        "chronoId": 48,
+        "season": 3,
+        "episode": 2,
+        "title": "ARC-Soldaten",
+        "videoId": "551221c3-372e-48a6-a42d-128265a6f23b",
+        "watched": false
+      },
+      {
+        "chronoId": 49,
+        "season": 3,
+        "episode": 4,
+        "title": "Einflusssphäre",
+        "videoId": "6f7096e8-2321-4f1b-9e4a-9b4562817865",
+        "watched": false
+      },
+      {
+        "chronoId": 50,
+        "season": 3,
+        "episode": 8,
+        "title": "Böse Pläne",
+        "videoId": "8482705e-137b-474c-a111-a83a45c3b9c7",
+        "watched": false
+      },
+      {
+        "chronoId": 51,
+        "season": 1,
+        "episode": 22,
+        "title": "Geiselnahme",
+        "videoId": "63f705e4-8d47-4e38-993d-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 52,
+        "season": 3,
+        "episode": 9,
+        "title": "Jagd auf Ziro",
+        "videoId": "025816e8-25f0-453c-b16a-0d9c4c70d057",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Helden auf beiden Seiten",
+    "episodes": [
+      {
+        "chronoId": 53,
+        "season": 3,
+        "episode": 10,
+        "title": "Helden auf beiden Seiten",
+        "videoId": "129ffe68-9889-4919-9189-2af4e259e8f6",
+        "watched": false
+      },
+      {
+        "chronoId": 54,
+        "season": 3,
+        "episode": 11,
+        "title": "Suche nach Frieden",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 55,
+        "season": 2,
+        "episode": 15,
+        "title": "Senatsmorde",
+        "videoId": "662054a8-6486-4527-902e-ddb8964c0525",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Nachtschwestern",
+    "episodes": [
+      {
+        "chronoId": 56,
+        "season": 3,
+        "episode": 12,
+        "title": "Nachtschwestern",
+        "videoId": "6732f746-17b5-406b-944a-10cb46205494",
+        "watched": false
+      },
+      {
+        "chronoId": 57,
+        "season": 3,
+        "episode": 13,
+        "title": "Monster",
+        "videoId": "808c4535-9196-4155-8321-4e7886470876",
+        "watched": false
+      },
+      {
+        "chronoId": 58,
+        "season": 3,
+        "episode": 14,
+        "title": "Hexen des Nebels",
+        "videoId": "61a20159-e94f-4422-a9d5-1f953a9924c5",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Mortis",
+    "episodes": [
+      {
+        "chronoId": 59,
+        "season": 3,
+        "episode": 15,
+        "title": "Oberherren",
+        "videoId": "19f96b99-1300-413c-824c-d477e69f0692",
+        "watched": false
+      },
+      {
+        "chronoId": 60,
+        "season": 3,
+        "episode": 16,
+        "title": "Altar von Mortis",
+        "videoId": "025a1e26-e155-4426-8add-452174f67c52",
+        "watched": false
+      },
+      {
+        "chronoId": 61,
+        "season": 3,
+        "episode": 17,
+        "title": "Geister von Mortis",
+        "videoId": "3c72e293-973a-45c1-9257-2e118c72b220",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Die Zitadelle",
+    "episodes": [
+      {
+        "chronoId": 62,
+        "season": 3,
+        "episode": 18,
+        "title": "Die Zitadelle",
+        "videoId": "f623e161-129b-4e1b-a61f-13a695f85060",
+        "watched": false
+      },
+      {
+        "chronoId": 63,
+        "season": 3,
+        "episode": 19,
+        "title": "Gegenangriff",
+        "videoId": "1d8e1351-3444-489e-939e-22442240562e",
+        "watched": false
+      },
+      {
+        "chronoId": 64,
+        "season": 3,
+        "episode": 20,
+        "title": "Rettung der Zitadelle",
+        "videoId": "28169e0e-f886-452f-9173-77a8353d9e9e",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Ahsoka entführt",
+    "episodes": [
+      {
+        "chronoId": 65,
+        "season": 3,
+        "episode": 21,
+        "title": "Verlorener Padawan",
+        "videoId": "93690a2d-2292-4911-9a25-9508544e3b3e",
+        "watched": false
+      },
+      {
+        "chronoId": 66,
+        "season": 3,
+        "episode": 22,
+        "title": "Wookiee-Jagd",
+        "videoId": "214a1d47-832f-410c-8035-23c01e389445",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Schlacht von Mon Cala",
+    "episodes": [
+      {
+        "chronoId": 67,
+        "season": 4,
+        "episode": 1,
+        "title": "Wasserkrieg",
+        "videoId": "c76a1435-209a-413c-994c-87d39a667362",
+        "watched": false
+      },
+      {
+        "chronoId": 68,
+        "season": 4,
+        "episode": 2,
+        "title": "Gungan-Angriff",
+        "videoId": "4c43a432-843e-4573-827c-3f2d228c2e42",
+        "watched": false
+      },
+      {
+        "chronoId": 69,
+        "season": 4,
+        "episode": 3,
+        "title": "Gefangene",
+        "videoId": "765d7065-224e-473d-8e42-1e2446d4204d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 4 Fortsetzung",
+    "episodes": [
+      {
+        "chronoId": 70,
+        "season": 4,
+        "episode": 4,
+        "title": "Schattenkrieger",
+        "videoId": "54e1837c-3571-4217-a481-42213715c0d2",
+        "watched": false
+      },
+      {
+        "chronoId": 71,
+        "season": 4,
+        "episode": 5,
+        "title": "Gnadenmission",
+        "videoId": "2013e843-8f23-441d-a232-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 72,
+        "season": 4,
+        "episode": 6,
+        "title": "Nomaden-Droiden",
+        "videoId": "41566711-6433-40a2-b924-42b8e360f065",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Schlacht von Umbara",
+    "episodes": [
+      {
+        "chronoId": 73,
+        "season": 4,
+        "episode": 7,
+        "title": "Dunkelheit auf Umbara",
+        "videoId": "41e92437-1830-4e30-b385-d3c5003e670d",
+        "watched": false
+      },
+      {
+        "chronoId": 74,
+        "season": 4,
+        "episode": 8,
+        "title": "Der General",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 75,
+        "season": 4,
+        "episode": 9,
+        "title": "Plan des Aufruhrs",
+        "videoId": "56960155-4d2d-4d37-8f5c-8979148b111e",
+        "watched": false
+      },
+      {
+        "chronoId": 76,
+        "season": 4,
+        "episode": 10,
+        "title": "Gemetzel von Krell",
+        "videoId": "551221c3-372e-48a6-a42d-128265a6f23b",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Sklaven der Republik",
+    "episodes": [
+      {
+        "chronoId": 77,
+        "season": 4,
+        "episode": 11,
+        "title": "Entführt",
+        "videoId": "6f7096e8-2321-4f1b-9e4a-9b4562817865",
+        "watched": false
+      },
+      {
+        "chronoId": 78,
+        "season": 4,
+        "episode": 12,
+        "title": "Sklaven der Republik",
+        "videoId": "8482705e-137b-474c-a111-a83a45c3b9c7",
+        "watched": false
+      },
+      {
+        "chronoId": 79,
+        "season": 4,
+        "episode": 13,
+        "title": "Flucht von Kadavo",
+        "videoId": "63f705e4-8d47-4e38-993d-243e85e21509",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Obi-Wan Undercover",
+    "episodes": [
+      {
+        "chronoId": 80,
+        "season": 4,
+        "episode": 14,
+        "title": "Ein Freund in Not",
+        "videoId": "025816e8-25f0-453c-b16a-0d9c4c70d057",
+        "watched": false
+      },
+      {
+        "chronoId": 81,
+        "season": 4,
+        "episode": 15,
+        "title": "Täuschung",
+        "videoId": "129ffe68-9889-4919-9189-2af4e259e8f6",
+        "watched": false
+      },
+      {
+        "chronoId": 82,
+        "season": 4,
+        "episode": 16,
+        "title": "Freunde und Feinde",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 83,
+        "season": 4,
+        "episode": 17,
+        "title": "Die Kiste",
+        "videoId": "662054a8-6486-4527-902e-ddb8964c0525",
+        "watched": false
+      },
+      {
+        "chronoId": 84,
+        "season": 4,
+        "episode": 18,
+        "title": "Krise auf Naboo",
+        "videoId": "6732f746-17b5-406b-944a-10cb46205494",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Darth Mauls Rückkehr",
+    "episodes": [
+      {
+        "chronoId": 85,
+        "season": 4,
+        "episode": 19,
+        "title": "Massaker",
+        "videoId": "808c4535-9196-4155-8321-4e7886470876",
+        "watched": false
+      },
+      {
+        "chronoId": 86,
+        "season": 4,
+        "episode": 20,
+        "title": "Kopfgeld",
+        "videoId": "61a20159-e94f-4422-a9d5-1f953a9924c5",
+        "watched": false
+      },
+      {
+        "chronoId": 87,
+        "season": 4,
+        "episode": 21,
+        "title": "Brüder",
+        "videoId": "19f96b99-1300-413c-824c-d477e69f0692",
+        "watched": false
+      },
+      {
+        "chronoId": 88,
+        "season": 4,
+        "episode": 22,
+        "title": "Rache",
+        "videoId": "025a1e26-e155-4426-8add-452174f67c52",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Befreiung von Onderon",
+    "warning": "Achtung: S5E01 spielt erst später! Dieser Arc beginnt mit S5E02.",
+    "episodes": [
+      {
+        "chronoId": 89,
+        "season": 5,
+        "episode": 2,
+        "title": "Krieg an zwei Fronten",
+        "videoId": "3c72e293-973a-45c1-9257-2e118c72b220",
+        "watched": false
+      },
+      {
+        "chronoId": 90,
+        "season": 5,
+        "episode": 3,
+        "title": "Spitzenreiter",
+        "videoId": "f623e161-129b-4e1b-a61f-13a695f85060",
+        "watched": false
+      },
+      {
+        "chronoId": 91,
+        "season": 5,
+        "episode": 4,
+        "title": "Der sanfte Krieg",
+        "videoId": "1d8e1351-3444-489e-939e-22442240562e",
+        "watched": false
+      },
+      {
+        "chronoId": 92,
+        "season": 5,
+        "episode": 5,
+        "title": "Kipppunkte",
+        "videoId": "28169e0e-f886-452f-9173-77a8353d9e9e",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Jedi-Jünglinge",
+    "episodes": [
+      {
+        "chronoId": 93,
+        "season": 5,
+        "episode": 6,
+        "title": "Die Versammlung",
+        "videoId": "93690a2d-2292-4911-9a25-9508544e3b3e",
+        "watched": false
+      },
+      {
+        "chronoId": 94,
+        "season": 5,
+        "episode": 7,
+        "title": "Eine Kraftprobe",
+        "videoId": "214a1d47-832f-410c-8035-23c01e389445",
+        "watched": false
+      },
+      {
+        "chronoId": 95,
+        "season": 5,
+        "episode": 8,
+        "title": "Auf dem Weg zur Rettung",
+        "videoId": "c76a1435-209a-413c-994c-87d39a667362",
+        "watched": false
+      },
+      {
+        "chronoId": 96,
+        "season": 5,
+        "episode": 9,
+        "title": "Eine notwendige Bindung",
+        "videoId": "4c43a432-843e-4573-827c-3f2d228c2e42",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Droiden-Verschwörung",
+    "episodes": [
+      {
+        "chronoId": 97,
+        "season": 5,
+        "episode": 10,
+        "title": "Geheimwaffen",
+        "videoId": "765d7065-224e-473d-8e42-1e2446d4204d",
+        "watched": false
+      },
+      {
+        "chronoId": 98,
+        "season": 5,
+        "episode": 11,
+        "title": "Ein sonniger Tag in der Leere",
+        "videoId": "54e1837c-3571-4217-a481-42213715c0d2",
+        "watched": false
+      },
+      {
+        "chronoId": 99,
+        "season": 5,
+        "episode": 12,
+        "title": "Vermisst im Einsatz",
+        "videoId": "2013e843-8f23-441d-a232-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 100,
+        "season": 5,
+        "episode": 13,
+        "title": "Punkt ohne Wiederkehr",
+        "videoId": "41566711-6433-40a2-b924-42b8e360f065",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Mauls Schattenkollektiv",
+    "episodes": [
+      {
+        "chronoId": 101,
+        "season": 5,
+        "episode": 1,
+        "title": "Wiederbelebung",
+        "videoId": "41e92437-1830-4e30-b385-d3c5003e670d",
+        "watched": false
+      },
+      {
+        "chronoId": 102,
+        "season": 5,
+        "episode": 14,
+        "title": "Eminenz",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 103,
+        "season": 5,
+        "episode": 15,
+        "title": "Schattierungen der Vernunft",
+        "videoId": "56960155-4d2d-4d37-8f5c-8979148b111e",
+        "watched": false
+      },
+      {
+        "chronoId": 104,
+        "season": 5,
+        "episode": 16,
+        "title": "Die Gesetzlosen",
+        "videoId": "551221c3-372e-48a6-a42d-128265a6f23b",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Ahsoka unter Verdacht",
+    "episodes": [
+      {
+        "chronoId": 105,
+        "season": 5,
+        "episode": 17,
+        "title": "Sabotage",
+        "videoId": "6f7096e8-2321-4f1b-9e4a-9b4562817865",
+        "watched": false
+      },
+      {
+        "chronoId": 106,
+        "season": 5,
+        "episode": 18,
+        "title": "Der Jedi, der zu viel wusste",
+        "videoId": "8482705e-137b-474c-a111-a83a45c3b9c7",
+        "watched": false
+      },
+      {
+        "chronoId": 107,
+        "season": 5,
+        "episode": 19,
+        "title": "Einen Jedi fangen",
+        "videoId": "63f705e4-8d47-4e38-993d-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 108,
+        "season": 5,
+        "episode": 20,
+        "title": "Der falsche Jedi",
+        "videoId": "025816e8-25f0-453c-b16a-0d9c4c70d057",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Staffel 6: The Lost Missions",
+    "isSeason": true,
+    "episodes": [
+      {
+        "chronoId": 109,
+        "season": 6,
+        "episode": 1,
+        "title": "Das Unbekannte",
+        "videoId": "129ffe68-9889-4919-9189-2af4e259e8f6",
+        "watched": false
+      },
+      {
+        "chronoId": 110,
+        "season": 6,
+        "episode": 2,
+        "title": "Verschwörung",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 111,
+        "season": 6,
+        "episode": 3,
+        "title": "Flüchtling",
+        "videoId": "662054a8-6486-4527-902e-ddb8964c0525",
+        "watched": false
+      },
+      {
+        "chronoId": 112,
+        "season": 6,
+        "episode": 4,
+        "title": "Befehle",
+        "videoId": "6732f746-17b5-406b-944a-10cb46205494",
+        "watched": false
+      },
+      {
+        "chronoId": 113,
+        "season": 6,
+        "episode": 5,
+        "title": "Ein alter Freund",
+        "videoId": "808c4535-9196-4155-8321-4e7886470876",
+        "watched": false
+      },
+      {
+        "chronoId": 114,
+        "season": 6,
+        "episode": 6,
+        "title": "Der Aufstieg von Clovis",
+        "videoId": "61a20159-e94f-4422-a9d5-1f953a9924c5",
+        "watched": false
+      },
+      {
+        "chronoId": 115,
+        "season": 6,
+        "episode": 7,
+        "title": "Krise im Herzen",
+        "videoId": "19f96b99-1300-413c-824c-d477e69f0692",
+        "watched": false
+      },
+      {
+        "chronoId": 116,
+        "season": 6,
+        "episode": 8,
+        "title": "Die Verschwundenen: Teil 1",
+        "videoId": "025a1e26-e155-4426-8add-452174f67c52",
+        "watched": false
+      },
+      {
+        "chronoId": 117,
+        "season": 6,
+        "episode": 9,
+        "title": "Die Verschwundenen: Teil 2",
+        "videoId": "3c72e293-973a-45c1-9257-2e118c72b220",
+        "watched": false
+      },
+      {
+        "chronoId": 118,
+        "season": 6,
+        "episode": 10,
+        "title": "Der Verlorene",
+        "videoId": "f623e161-129b-4e1b-a61f-13a695f85060",
+        "watched": false
+      },
+      {
+        "chronoId": 119,
+        "season": 6,
+        "episode": 11,
+        "title": "Stimmen",
+        "videoId": "1d8e1351-3444-489e-939e-22442240562e",
+        "watched": false
+      },
+      {
+        "chronoId": 120,
+        "season": 6,
+        "episode": 12,
+        "title": "Schicksal",
+        "videoId": "28169e0e-f886-452f-9173-77a8353d9e9e",
+        "watched": false
+      },
+      {
+        "chronoId": 121,
+        "season": 6,
+        "episode": 13,
+        "title": "Opfer",
+        "videoId": "93690a2d-2292-4911-9a25-9508544e3b3e",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Ahsokas Weg",
+    "warning": "Achtung: Dieser Arc (S7E05-08) spielt VOR dem 'The Bad Batch'-Arc (S7E01-04).",
+    "episodes": [
+      {
+        "chronoId": 122,
+        "season": 7,
+        "episode": 5,
+        "title": "Spurlos verschwunden",
+        "videoId": "214a1d47-832f-410c-8035-23c01e389445",
+        "watched": false
+      },
+      {
+        "chronoId": 123,
+        "season": 7,
+        "episode": 6,
+        "title": "Deal No Deal",
+        "videoId": "c76a1435-209a-413c-994c-87d39a667362",
+        "watched": false
+      },
+      {
+        "chronoId": 124,
+        "season": 7,
+        "episode": 7,
+        "title": "Gefährliche Schulden",
+        "videoId": "4c43a432-843e-4573-827c-3f2d228c2e42",
+        "watched": false
+      },
+      {
+        "chronoId": 125,
+        "season": 7,
+        "episode": 8,
+        "title": "Wieder vereint",
+        "videoId": "765d7065-224e-473d-8e42-1e2446d4204d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "The Bad Batch",
+    "episodes": [
+      {
+        "chronoId": 126,
+        "season": 7,
+        "episode": 1,
+        "title": "The Bad Batch",
+        "videoId": "54e1837c-3571-4217-a481-42213715c0d2",
+        "watched": false
+      },
+      {
+        "chronoId": 127,
+        "season": 7,
+        "episode": 2,
+        "title": "Ein fernes Echo",
+        "videoId": "2013e843-8f23-441d-a232-243e85e21509",
+        "watched": false
+      },
+      {
+        "chronoId": 128,
+        "season": 7,
+        "episode": 3,
+        "title": "Auf den Flügeln der Keeradaks",
+        "videoId": "41566711-6433-40a2-b924-42b8e360f065",
+        "watched": false
+      },
+      {
+        "chronoId": 129,
+        "season": 7,
+        "episode": 4,
+        "title": "Unerledigte Geschäfte",
+        "videoId": "41e92437-1830-4e30-b385-d3c5003e670d",
+        "watched": false
+      }
+    ]
+  },
+  {
+    "arcTitle": "Das Finale: Belagerung von Mandalore",
+    "episodes": [
+      {
+        "chronoId": 130,
+        "season": 7,
+        "episode": 9,
+        "title": "Alte Freunde nicht vergessen",
+        "videoId": "395431b9-1e3d-426b-9588-438965f7c355",
+        "watched": false
+      },
+      {
+        "chronoId": 131,
+        "season": 7,
+        "episode": 10,
+        "title": "Phantom-Lehrling",
+        "videoId": "56960155-4d2d-4d37-8f5c-8979148b111e",
+        "watched": false
+      },
+      {
+        "chronoId": 132,
+        "season": 7,
+        "episode": 11,
+        "title": "Zerschmettert",
+        "videoId": "551221c3-372e-48a6-a42d-128265a6f23b",
+        "watched": false
+      },
+      {
+        "chronoId": 133,
+        "season": 7,
+        "episode": 12,
+        "title": "Sieg und Tod",
+        "videoId": "6f7096e8-2321-4f1b-9e4a-9b4562817865",
+        "watched": false
+      }
+    ]
+  }
+]
